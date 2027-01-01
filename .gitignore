@@ -1,0 +1,23 @@
+# Author: Seunayo E. Johnson
+# Ignore MATLAB temporary and generated files
+
+# Autosave and backup files
+*.asv
+*.m~
+~$*
+*.tmp
+*.bak
+
+# Generated data, figures and compiled artifacts
+*.mat
+*.fig
+*.mex*
+*.p
+slprj/
+*.slxc
+
+# Editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
