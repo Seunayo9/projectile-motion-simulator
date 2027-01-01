@@ -50,7 +50,8 @@ formulas and that 45 degrees gives the greatest range from ground level.
 
 Running `main` with the defaults writes `trajectories.png` in the same folder:
 
-![Sample trajectories](trajectories.png)
+<img width="1432" height="827" alt="image" src="https://github.com/user-attachments/assets/febfa15f-0ad0-40de-9d5c-64bf817b38be" />
+
 
 ## Limitations
 
